@@ -1,6 +1,6 @@
 import express from "express";
-import { SaveURL } from "../Controllers/SaveURL.js";
-import { RedirectURL } from "../Controllers/RedirectURL.js";
+import { SaveURL } from "../controllers/SaveURL.js";
+import { RedirectURL } from "../controllers/RedirectURL.js";
 
 const router = express.Router();
 
