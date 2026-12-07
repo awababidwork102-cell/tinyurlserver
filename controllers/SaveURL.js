@@ -1,5 +1,5 @@
 import { URLs } from "../models/url.js";
-import { generateShortId } from "../Utils/keys.js";
+import { generateShortId } from "../utils/keys.js";
 
 export const SaveURL = async (req, res) => {
   const { longUrl } = req.body;
