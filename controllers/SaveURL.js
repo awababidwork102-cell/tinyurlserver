@@ -1,4 +1,4 @@
-import { URLs } from "../Models/url.js";
+import { URLs } from "../models/url.js";
 import { generateShortId } from "../Utils/Keys.js";
 
 export const SaveURL = async (req, res) => {
@@ -7,7 +7,7 @@ export const SaveURL = async (req, res) => {
     const shortId = generateShortId(7);
     const newURL = new URLs({ longUrl: longUrl, shortId: shortId });
     await newURL.save();
-    const shortURL = `http://localhost:5050/${shortId}`;
+    const shortURL = `tinyurlserver-production-93172c5f.up.railway.app/${shortId}`;
     res.status(200).json({
       ok: true,
       shortURL: shortURL,
