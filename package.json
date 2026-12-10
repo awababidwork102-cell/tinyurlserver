@@ -20,11 +20,14 @@
   },
   "homepage": "https://github.com/awababidwork102-cell/tinyurlserver#readme",
   "dependencies": {
+    "bcrypt": "^6.0.0",
     "cors": "^2.8.6",
     "dotenv": "^18.0.10",
     "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.3",
     "mongoose": "^9.13.2",
     "nanoid": "^6.0.2",
-    "nodemon": "^3.1.14"
+    "nodemon": "^3.1.14",
+    "redis": "^6.4.0"
   }
 }
